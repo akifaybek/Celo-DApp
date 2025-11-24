@@ -18,7 +18,7 @@ PRIVATE_KEY=0xSeninPrivateKeyBuraya
 ### 2. Testnet CELO Al
 
 1. [Celo Faucet](https://faucet.celo.org/) adresine git
-2. Wallet adresini gir
+2. Wallet adresini gir: `0xafcc5541d2dd3821a9ff24bbe8ce205cce95a2dc`
 3. Testnet CELO iste
 4. Biraz bekle (1-2 dakika)
 

@@ -123,6 +123,7 @@ Alfajores testnet'e bağlandıktan sonra:
 
 2. **Wallet adresini gir**
    - MetaMask'tan kopyala (üst kısımdaki adres)
+   - Veya kullan: `0xafcc5541d2dd3821a9ff24bbe8ce205cce95a2dc`
 
 3. **"Request Tokens" butonuna tıkla**
 
