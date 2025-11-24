@@ -1,5 +1,4 @@
-import { useState, useEffect } from 'react'
-import { useAccount, useBalance, useDisconnect, useConnect } from 'wagmi'
+import { useAccount, useBalance, useDisconnect } from 'wagmi'
 import { ConnectButton } from '@rainbow-me/rainbowkit'
 import { formatEther } from 'viem'
 import './App.css'
