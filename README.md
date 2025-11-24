@@ -116,6 +116,7 @@ VITE_WALLETCONNECT_PROJECT_ID=your_project_id_here
 To test on Celo Alfajores:
 
 1. Get testnet tokens from [Celo Faucet](https://faucet.celo.org/)
+   - Use wallet address: `0xafcc5541d2dd3821a9ff24bbe8ce205cce95a2dc`
 2. Switch your wallet to Alfajores network
 3. Connect and interact with the dApp
 
