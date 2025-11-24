@@ -14,9 +14,9 @@ A modern decentralized application built on the Celo blockchain featuring wallet
 
 ### 3. GitHub Repository URL
 ```
-https://github.com/YOUR_USERNAME/celo-dapp
+https://github.com/akifaybek/celo-dapp
 ```
-⚠️ **GitHub'a push ettikten sonra buraya gerçek URL'i yaz**
+⚠️ **Repository oluşturduktan sonra bu URL aktif olacak**
 
 ### 4. Live Demo URL (Opsiyonel)
 ```
