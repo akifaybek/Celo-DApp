@@ -3,9 +3,8 @@ import { useAccount, useReadContract, useWriteContract, useWaitForTransactionRec
 import { formatEther, parseEther } from 'viem'
 import './TokenClaimer.css'
 
-// Contract address - will be set after deployment
-// For now, use a placeholder - user needs to deploy and update this
-const CLAIM_TOKEN_ADDRESS = '0x0000000000000000000000000000000000000000' // Update after deployment
+// Contract address - deployed on Remix (VM/Local)
+const CLAIM_TOKEN_ADDRESS = '0xddaAd340b0f1Ef65169Ae5E41A8b10776a75482d' // Deployed contract address
 
 const CLAIM_TOKEN_ABI = [
   {
